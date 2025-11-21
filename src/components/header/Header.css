@@ -1,0 +1,94 @@
+/* Header umumiy */
+.header {
+  width: 100%;
+  background-color: #ffffff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.dark .header {
+  background-color: #1f2937; /* dark mode background */
+}
+
+/* Container */
+.header-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo */
+.logo {
+  font-size: 1.75rem;
+  font-weight: bold;
+  color: #2563eb; /* blue */
+}
+
+/* Nav Links */
+.nav-links ul {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  cursor: pointer;
+  color: #374151;
+  transition: color 0.2s ease;
+}
+
+.nav-links li:hover {
+  color: #2563eb;
+}
+
+.dark .nav-links li {
+  color: #e5e7eb;
+}
+
+/* Right Section */
+.right-section {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* Light/Dark Switch */
+.mode-switch {
+  padding: 6px;
+  border-radius: 9999px;
+  background-color: #e5e7eb;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease;
+}
+
+.mode-switch:hover {
+  background-color: #d1d5db;
+}
+
+.dark .mode-switch {
+  background-color: #374151;
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+  color: #facc15;
+}
+
+.demo-badge {
+  background-color: #2563eb;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 9999px;
+  font-size: 1rem;
+  font-weight: 700;
+}

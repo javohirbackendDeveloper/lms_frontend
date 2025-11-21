@@ -1,0 +1,141 @@
+.info-section {
+  padding: 50px;
+}
+
+.info-container {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.info-left h2 {
+  font-size: 4rem;
+  color: #2563eb;
+  margin-bottom: 20px;
+}
+
+.info-left p {
+  font-size: 1.5rem;
+  line-height: 1.6;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  color: #374151;
+  margin-bottom: 30px;
+}
+
+/* Chap linklar */
+.left-links {
+  display: flex;
+  gap: 20px;
+}
+
+.start-btn {
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  background: linear-gradient(90deg, #3b82f6, #2563eb);
+  color: #ffffff;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: transform 0.2s;
+}
+
+.start-btn:hover {
+  transform: scale(1.05);
+}
+
+.demo-btn {
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  background: #ffffff;
+  color: #1e40af;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  border: 2px solid #1e40af;
+  transition: transform 0.2s;
+}
+
+.demo-btn:hover {
+  transform: scale(1.05);
+}
+
+/* O‘ng tomon */
+.info-right {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Main card */
+.main-card {
+  background: #1e40af;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  color: #ffffff;
+}
+
+.main-card h3 {
+  font-size: 2.5rem;
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.main-card p {
+  margin-bottom: 20px;
+  font-size: 1.2rem;
+  line-height: 1.6;
+}
+
+/* Register button */
+.register-btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #10b981;
+  color: #ffffff;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background 0.3s;
+}
+
+.register-btn:hover {
+  background: #059669;
+}
+
+/* 3 ta kichik card */
+.small-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.small-cards .card {
+  background: linear-gradient(135deg, #2563eb, #3b82f6);
+  padding: 20px;
+  border-radius: 12px;
+  color: #ffffff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.small-cards .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.small-cards .card h4 {
+  margin-bottom: 10px;
+  font-size: 1.4rem;
+  display: flex;
+  align-items: center;
+}
+
+.small-cards .card p {
+  font-size: 1rem;
+  line-height: 1.4;
+}

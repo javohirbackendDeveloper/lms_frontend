@@ -1,0 +1,61 @@
+.chance-section {
+  margin-top: 200px;
+}
+
+.chance-title {
+  text-align: center;
+  font-size: 3rem;
+  color: #1e3a8a;
+  margin-bottom: 50px;
+  font-weight: 700;
+}
+
+.chance-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.chance-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.chance-card:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+.chance-icon {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.chance-title-card {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #1f2937;
+}
+
+.chance-desc {
+  font-size: 0.95rem;
+  color: #4b5563;
+  line-height: 1.4;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .chance-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .chance-container {
+    grid-template-columns: 1fr;
+  }
+}
